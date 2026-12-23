@@ -1,0 +1,28 @@
+.student-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.student-details h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.student-details label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.student-details input,
+.student-details select {
+  width: 100%;
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
