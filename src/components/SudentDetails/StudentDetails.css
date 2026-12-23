@@ -1,13 +1,14 @@
 .student-details {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  max-width: 400px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.75rem;
+  max-width: 600px;
   margin: 0 auto;
-  padding: 1rem;
+  padding: 0.5rem 1rem;
 }
 
 .student-details h2 {
+  grid-column: 1 / -1;
   margin: 0;
   font-size: 1.2rem;
 }

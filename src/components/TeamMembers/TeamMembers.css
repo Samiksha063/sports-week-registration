@@ -13,6 +13,7 @@
 
 .member input,
 .member select {
+  width: 100%;
   padding: 0.5rem;
   font: inherit;
   border: 1px solid #aaa;
@@ -30,6 +31,7 @@
 
 .member .remove-member {
   display: block;
-  margin: 0 0 1rem auto;
-  background: #f3d4d4;
+  margin-left: auto;
+  background: #c0392b;
+  color: #fff;
 }
