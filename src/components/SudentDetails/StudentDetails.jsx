@@ -7,12 +7,12 @@ export default function StudentDetails(){
 
       <label>
         Student name
-        <input type="text" name="studentName" />
+        <input type="text" name="studentName" required />
       </label>
 
       <label>
         Course
-        <select name="course" defaultValue="">
+        <select name="course" defaultValue="" required>
           <option value="" disabled>Select course</option>
           <option value="BCSIT">BCSIT</option>
           <option value="BBA">BBA</option>
@@ -22,7 +22,7 @@ export default function StudentDetails(){
 
       <label>
         Semester
-        <select name="semester" defaultValue="">
+        <select name="semester" defaultValue="" required>
           <option value="" disabled>Select semester</option>
           <option value="I">I</option>
           <option value="III">III</option>
@@ -33,7 +33,7 @@ export default function StudentDetails(){
 
       <label>
         Gender
-        <select name="gender" defaultValue="">
+        <select name="gender" defaultValue="" required>
           <option value="" disabled>Select gender</option>
           <option value="male">Male</option>
           <option value="female">Female</option>

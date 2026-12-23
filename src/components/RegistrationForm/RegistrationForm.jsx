@@ -11,6 +11,8 @@ export default function RegistrationForm(sport) {
 
     const [type, setType] = useState('individual')
 
+    const [formCount, setFormCount] = useState(0)
+
     function changeType(newType) {
       setType(newType)
       setSelectedTeams([])
@@ -23,9 +25,27 @@ export default function RegistrationForm(sport) {
       setSelectedTeams([...selectedTeams, sport])
     }
   }
+
+    function handleSubmit(e) {
+      e.preventDefault()
+      const data = new FormData(e.target)
+
+      const noSport =
+        type === 'individual' ? data.getAll('sports').length === 0 : selectedTeams.length === 0
+
+      if (noSport) {
+        alert('Please select at least one game')
+        return
+      }
+
+      console.log([...data.entries()])
+      alert('Registered')
+      setSelectedTeams([])
+      setFormCount(formCount + 1)
+    }
   
   return (
-  <form>
+  <form key={formCount} onSubmit={handleSubmit}>
     <div className="type-options">
       <label>
         <input type="radio" checked={type === 'individual'} onChange={() => changeType('individual')} />
@@ -40,6 +60,8 @@ export default function RegistrationForm(sport) {
     {type === 'individual' && <StudentDetails />}
     <SportsList type={type} onTeamToggle={toggleTeam} />
     <TeamMembers selectedTeams={selectedTeams} />
+
+    <button type="submit" className="register-button">Register</button>
   </form>
 )
 }

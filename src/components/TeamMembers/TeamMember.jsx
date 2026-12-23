@@ -13,11 +13,11 @@ function TeamSection({ sport }) {
           <h3>Member {index + 1}</h3>
           <label>
             Name
-            <input type="text" name={`${sport}-name`} />
+            <input type="text" name={`${sport}-name`} required />
           </label>
           <label>
             Course
-            <select name={`${sport}-course`} defaultValue="">
+            <select name={`${sport}-course`} defaultValue="" required>
               <option value="" disabled>Select course</option>
               <option value="BCSIT">BCSIT</option>
               <option value="BBA">BBA</option>
@@ -26,7 +26,7 @@ function TeamSection({ sport }) {
           </label>
           <label>
             Semester
-            <select name={`${sport}-semester`} defaultValue="">
+            <select name={`${sport}-semester`} defaultValue="" required>
               <option value="" disabled>Select semester</option>
               <option value="I">I</option>
               <option value="III">III</option>
