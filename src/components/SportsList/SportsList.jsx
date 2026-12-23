@@ -1,7 +1,7 @@
 import { individualSports, teamSports } from '../../data/sports'
 import './SportsList.css'
 
-export default function SportsList() {
+export default function SportsList({ onTeamToggle }) {
   return (
     <section className="sports-list">
       <h2>Select sports</h2>
@@ -17,7 +17,7 @@ export default function SportsList() {
       <h3>Team games</h3>
       {teamSports.map((sport) => (
         <label key={sport}>
-          <input type="checkbox" name="teamSports" value={sport} />
+          <input type="checkbox" name="teamSports" value={sport} onChange={() => onTeamToggle(sport)} />
           {sport}
         </label>
       ))}
