@@ -1,16 +1,26 @@
-# React + Vite
+# Sports Club Registration App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Why it is made
+Our college sports club needs to register participants for many games across multiple semesters. The club asked the IT club for a web app to record these registrations, keep them in one place and export the details to Excel.
 
-Currently, two official plugins are available:
+## What it does
+- Registers participants with their name, semester, course and sex.
+- Lets one participant join multiple games.
+- Registers teams and their members for a game.
+- Lets the sports admin add, rename and remove games.
+- Lets the admin view, search, filter, edit and delete records.
+- Exports records to Excel.
+- Backs up and restores the data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Who uses it
+The sports admin, who enters all registrations on one computer. No login is needed.
 
-## React Compiler
+## Courses covered
+- BCSIT
+- BBA
+- BBA Finance
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Basic rules
+- There is no limit on team size or on games per participant.
+- Teams can include members from different courses, semesters and sexes.
+- A participant can be added to a game only once, and can be in only one team per game.
