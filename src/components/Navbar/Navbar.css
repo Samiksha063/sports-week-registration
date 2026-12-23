@@ -1,0 +1,23 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 1rem;
+}
+
+.navbar a {
+  padding: 0.75rem 0.25rem;
+  color: #222;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.navbar a:hover {
+  border-bottom-color: #ddd;
+}
+
+.navbar a.active {
+  border-bottom-color: #ffd23f;
+  font-weight: 600;
+}
